@@ -1,8 +1,8 @@
 class SessionMover < Formula
   desc "Switch Claude desktop accounts without losing Claude Code sessions"
   homepage "https://github.com/MahdiMajdian/claude-session-mover"
-  url "https://github.com/MahdiMajdian/claude-session-mover/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "e51a763f8ee0e270534bad5162c0f93a7c068140364ec9d7f0a72e10819154d0"
+  url "https://github.com/MahdiMajdian/claude-session-mover/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "cf6cc92275137229ed60a24a236fbedc13143f558895209c9267af51af5599db"
   license "MIT"
 
   depends_on :macos
